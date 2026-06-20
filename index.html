@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SteamDealsHub - Promoções da Steam em Reais</title>
+  <meta name="description" content="Encontre as melhores promoções da Steam em tempo real, com preços em reais (BRL)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">SteamDealsHub</a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Início</a>
+        <a href="deals.html" class="nav-link">Promoções</a>
+        <a href="favorites.html" class="nav-link">Favoritos</a>
+        <a href="login.html" class="nav-link">Entrar</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>As melhores <span class="gradient-text">promoções da Steam</span><br>em tempo real, em reais</h1>
+      <p>Descubra ofertas imperdíveis, acompanhe descontos e favorite seus jogos preferidos. Tudo direto da Steam.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="deals.html" class="btn btn-primary">Ver todas as promoções</a>
+        <a href="favorites.html" class="btn btn-secondary">Meus favoritos</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Destaques em promoção</h2>
+          <p>Selecionados diretamente da loja Steam.</p>
+        </div>
+        <a href="deals.html" class="btn btn-secondary">Ver tudo →</a>
+      </div>
+      <div id="featured-grid" class="deals-grid">
+        <div class="loading"><div class="spinner"></div>Carregando promoções...</div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">SteamDealsHub © 2026 - Dados fornecidos pela Steam.</div>
+  </footer>
+
+  <script src="js/steam.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

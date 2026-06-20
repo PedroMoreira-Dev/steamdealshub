@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Promoções - SteamDealsHub</title>
+  <meta name="description" content="Lista completa de promoções da Steam em reais, com filtros e ordenação." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">SteamDealsHub</a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Início</a>
+        <a href="deals.html" class="nav-link">Promoções</a>
+        <a href="favorites.html" class="nav-link">Favoritos</a>
+        <a href="login.html" class="nav-link">Entrar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Todas as promoções</h2>
+          <p>Busque, filtre e ordene as ofertas atuais.</p>
+        </div>
+      </div>
+
+      <div class="filters">
+        <div>
+          <label for="f-search">Buscar por nome</label>
+          <input id="f-search" type="text" placeholder="Ex: Cyberpunk, Elden Ring..." />
+        </div>
+        <div>
+          <label for="f-discount">Desconto mínimo (%)</label>
+          <input id="f-discount" type="number" min="0" max="100" value="0" />
+        </div>
+        <div>
+          <label for="f-sort">Ordenar por</label>
+          <select id="f-sort">
+            <option value="discount-desc">Maior desconto</option>
+            <option value="price-asc">Menor preço</option>
+            <option value="price-desc">Maior preço</option>
+            <option value="name-asc">Nome (A-Z)</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="deals-grid" class="deals-grid">
+        <div class="loading"><div class="spinner"></div>Carregando promoções...</div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">SteamDealsHub © 2026 - Dados fornecidos pela Steam.</div>
+  </footer>
+
+  <script src="js/steam.js"></script>
+  <script src="js/deals.js"></script>
+</body>
+</html>

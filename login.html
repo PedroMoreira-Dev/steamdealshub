@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entrar - SteamDealsHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">SteamDealsHub</a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Início</a>
+        <a href="deals.html" class="nav-link">Promoções</a>
+        <a href="favorites.html" class="nav-link">Favoritos</a>
+        <a href="login.html" class="nav-link">Entrar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="auth-card">
+        <h2>Entrar</h2>
+        <p class="muted">Autenticação demo - os dados ficam apenas no seu navegador.</p>
+        <form id="login-form">
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input id="email" type="email" required placeholder="voce@exemplo.com" />
+          </div>
+          <div class="field">
+            <label for="password">Senha</label>
+            <input id="password" type="password" required placeholder="••••••••" />
+          </div>
+          <button class="btn btn-primary" type="submit">Entrar</button>
+          <p id="login-msg" style="margin-top:14px;font-size:.9rem;"></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">SteamDealsHub © 2026</div>
+  </footer>
+
+  <script src="js/steam.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Favoritos - SteamDealsHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">SteamDealsHub</a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Início</a>
+        <a href="deals.html" class="nav-link">Promoções</a>
+        <a href="favorites.html" class="nav-link">Favoritos</a>
+        <a href="login.html" class="nav-link">Entrar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Seus favoritos</h2>
+          <p>Jogos que você salvou para acompanhar de perto.</p>
+        </div>
+      </div>
+      <div id="fav-grid" class="deals-grid"></div>
+      <div id="fav-empty" class="empty" style="display:none;">
+        Você ainda não favoritou nenhum jogo. Vá em <a href="deals.html" style="color:var(--primary);">Promoções</a> e clique no ♡.
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">SteamDealsHub © 2026 - Dados fornecidos pela Steam.</div>
+  </footer>
+
+  <script src="js/steam.js"></script>
+  <script src="js/favorites.js"></script>
+</body>
+</html>
